@@ -1,0 +1,30 @@
+# ROS2 generated files
+build/
+install/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.swp
+*.save
+*.bak
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+*.pem
+*.key
