@@ -7,7 +7,6 @@
 
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E) ![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-E95420) ![YOLOv8](https://img.shields.io/badge/YOLO-v8-111827) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Arduino](https://img.shields.io/badge/Arduino-MCU-00979D)
 
-<img src="assets/vehicle/vehicle_side.jpg" width="600" alt="대회 차량">
 
 [대회 영상 보기 (YouTube)](https://www.youtube.com/watch?v=5do46bXIABA)
 
